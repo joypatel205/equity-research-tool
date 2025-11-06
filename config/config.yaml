@@ -1,0 +1,96 @@
+# ===================================================================================================
+# EQUITY RESEARCH ANALYSIS TOOL - CONFIGURATION
+# ===================================================================================================
+
+analysis:
+  ticker: "HDFCBANK.NS"
+  company_name: "HDFC Bank Limited"
+  peer_tickers:
+    - "ICICIBANK.NS"
+    - "AXISBANK.NS"
+    - "KOTAKBANK.NS"
+
+data:
+  period: "5y"
+  cache_enabled: true
+  cache_dir: "./data/raw"
+
+company:
+  shares_outstanding: 40  # Crores
+  sector: "Banking"
+  net_debt: 200  # Crores
+  peer_shares_outstanding:
+    ICICIBANK.NS: 50
+    AXISBANK.NS: 38
+    KOTAKBANK.NS: 45
+
+dcf:
+  projection_years: 5
+  fcf_current: 180  # Crores
+  growth_rates: [0.12, 0.11, 0.10, 0.09, 0.08]
+  terminal_growth_rate: 0.025
+  wacc: 0.10  # 10%
+  net_debt: 200
+
+valuation:
+  peer_pe_multiple: 20
+  peer_pb_multiple: 2.5
+  valuation_weights:
+    dcf: 0.50
+    pe: 0.25
+    pb: 0.25
+
+reporting:
+  generate_pdf: true
+  generate_powerbi: true
+  generate_json: true
+
+output_directory: "./output/reports"
+# ===================================================================================================
+# EQUITY RESEARCH ANALYSIS TOOL - CONFIGURATION
+# ===================================================================================================
+
+# analysis:
+#   ticker: "INFY.NS"
+#   company_name: "Infosys Limited"
+#   peer_tickers:
+#     - "TCS.NS"
+#     - "WIPRO.NS"
+#     - "TECHM.NS"
+
+# data:
+#   period: "5y"
+#   cache_enabled: true
+#   cache_dir: "./data/raw"
+
+# company:
+#   shares_outstanding: 41   # Crores (update as per current data)
+#   sector: "IT Services"
+#   net_debt: 0   # Crores (Infosys usually has net cash)
+#   peer_shares_outstanding:
+#     TCS.NS: 37
+#     WIPRO.NS: 54
+#     TECHM.NS: 97
+
+# dcf:
+#   projection_years: 5
+#   fcf_current: 13000   # Crores
+#   growth_rates: [0.08, 0.07, 0.06, 0.05, 0.04]
+#   terminal_growth_rate: 0.025
+#   wacc: 0.12   # 12%
+#   net_debt: 0
+
+# valuation:
+#   peer_pe_multiple: 23
+#   peer_pb_multiple: 5.5
+#   valuation_weights:
+#     dcf: 0.50
+#     pe: 0.25
+#     pb: 0.25
+
+# reporting:
+#   generate_pdf: true
+#   generate_powerbi: true
+#   generate_json: true
+
+# output_directory: "./output/reports"

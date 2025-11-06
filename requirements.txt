@@ -1,0 +1,25 @@
+﻿# Financial Data - Pre-built wheels only (no compilation)
+yfinance>=0.2.32
+pandas>=1.5.0
+pandas-datareader>=0.10.0
+
+# Numerical Computing - Pre-built wheels
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Analysis
+scikit-learn>=1.0.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Reporting
+reportlab>=4.0.0
+
+# Configuration & Utilities
+PyYAML>=6.0
+python-dotenv>=0.19.0
+
+# Testing (optional)
+pytest>=7.0.0

@@ -1,0 +1,33 @@
+# Stock-specific parameters for different companies
+stocks:
+  "HDFCBANK.NS":
+    revenue_current: 180000  # Crores
+    fcf_current: 8000       # Crores (more realistic for banking)
+    fallback_eps: 85        # Rs
+    growth_rates: [0.06, 0.05, 0.04, 0.04, 0.03]
+    wacc: 0.14
+    peer_pe: 18
+    
+  "INFY.NS":
+    revenue_current: 65000   # Crores
+    fcf_current: 6500       # Crores (10% FCF margin)
+    fallback_eps: 65        # Rs
+    growth_rates: [0.08, 0.07, 0.06, 0.05, 0.04]
+    wacc: 0.12
+    peer_pe: 23
+    
+  "TCS.NS":
+    revenue_current: 75000   # Crores
+    fcf_current: 15000      # Crores
+    fallback_eps: 120       # Rs
+    growth_rates: [0.09, 0.08, 0.07, 0.06, 0.05]
+    wacc: 0.12
+    peer_pe: 25
+    
+  "RELIANCE.NS":
+    revenue_current: 850000  # Crores
+    fcf_current: 42500      # Crores (5% FCF margin)
+    fallback_eps: 180       # Rs
+    growth_rates: [0.07, 0.06, 0.05, 0.04, 0.03]
+    wacc: 0.12
+    peer_pe: 15
